@@ -1,0 +1,6 @@
+fastapi>=0.115.0
+uvicorn[standard]
+pydantic[email]
+itsdangerous
+jinja2
+python-multipart
